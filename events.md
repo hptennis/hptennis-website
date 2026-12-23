@@ -4,13 +4,13 @@ title: Events
 
 ## Club events and tournaments
 
-### Christmas Tournament & Quiz
+### Winter Games Evening
 
 ## Date and Time
 
-**When:** Wednesday 2nd December, 6pm start
+**When:** Saturday 16 January 2026, 4 pm start
 
-![pizza poster](../images/xmas-quiz-202612.png)
+![games poster](../images/games-night-202701.jpeg)
 
 
 
@@ -23,6 +23,7 @@ All ladies members are invited for friendly tennis and afternoon tea, whether yo
 
 -->
 
+<!--
 ### AGM
 **When:** Monday 23 November, 7pm
 
@@ -32,4 +33,5 @@ Expected to be at Eastbourne & District Indoor Bowls Club, Hampden Park.
 **When:** Wednesday 2 December, 6pm start
 
 A Christmas-themed evening for all members: a closely fought tournament, a Christmas buffet (please contribute!) and a quiz. Mulled wine and soft drinks provided. Come along whether you're playing or not.
+-->
 
